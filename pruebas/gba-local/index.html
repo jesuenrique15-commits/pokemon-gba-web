@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Prueba GBA Arcade</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      background: #0d111d;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    #game {
+      width: 100%;
+      max-width: 900px;
+      height: 600px;
+      margin: auto;
+      background: #080d1d;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎮 Pokémon GBA Arcade - Prueba</h1>
+  <p>EmulatorJS 4.2.3 local</p>
+
+  
+<div id="game"></div>
+
+<script>
+  window.EJS_player = "#game";
+  window.EJS_core = "gba";
+  window.EJS_gameName = "Prueba GBA";
+
+  // Juego alojado en nuestro GitHub
+  window.EJS_gameUrl = "../../roms/prueba.gba";
+
+  // Archivos propios de EmulatorJS
+  window.EJS_pathtodata = "../../emulatorjs/data/";
+
+  window.EJS_language = "en-US";
+  window.EJS_disableAutoLang = true;
+  window.EJS_startOnLoaded = false;
+</script>
+
+<script src="../../emulatorjs/data/loader.js"></script>
+</body>
+</html>
